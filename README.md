@@ -3,6 +3,8 @@
 
 Map the user-defined key to Play / Pause on Lenovo laptops, with no flashing console window.
 
+_Note: I've tested on ThinkPad T14s Gen 6._
+
 ## How it works
 
 `Launcher.cs` is a self-contained C# program that calls the Win32 `SendMessageW` API, sending a `WM_APPCOMMAND / APPCOMMAND_MEDIA_PLAY_PAUSE` message directly to the foreground window. No subprocesses, no admin rights required.
